@@ -2,7 +2,9 @@
 
 I examine customer engagement and observed 30-day churn using Python, pandas and Matplotlib. The dataset contains 1,000 reproducible synthetic customer records.
 
-![Computed churn analysis dashboard](analysis_preview.png)
+![Data-derived interactive dashboard design](analysis_preview.png)
+
+**[Explore the interactive dashboard](dashboard.html)** — download the HTML file and open it in a browser. Use the filter and Reset button to explore the calculated views offline.
 
 ## Findings
 

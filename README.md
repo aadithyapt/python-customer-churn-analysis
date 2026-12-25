@@ -6,7 +6,7 @@ I use Python, pandas, NumPy and Matplotlib to explore data, calculate meaningful
 
 [![Customer churn analysis preview](customer-churn-eda/analysis_preview.png)](customer-churn-eda/)
 
-[Project README](customer-churn-eda/) | [Jupyter notebook](customer-churn-eda/customer_churn_eda.ipynb) | [Python script](customer-churn-eda/analysis.py) | [Dataset](customer-churn-eda/customers.csv) | [Analysis outputs](customer-churn-eda/outputs/)
+[Project README](customer-churn-eda/) | [Interactive dashboard](customer-churn-eda/dashboard.html) | [Jupyter notebook](customer-churn-eda/customer_churn_eda.ipynb) | [Python script](customer-churn-eda/analysis.py) | [Dataset](customer-churn-eda/customers.csv) | [Analysis outputs](customer-churn-eda/outputs/)
 
 My case study explores churn associations across customer engagement and support-ticket cohorts using synthetic data. It includes data quality checks and reproducible charts.
 
